@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    font-family: Montserrat,sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+.header {
+    font-size: 200px;
+    font-weight: 900;
+    position: relative;
+    opacity: 0.5;
+     
+}
+.black {
+    color: black;
+    font-size: 200px;
+    top: 200px;
+    left: 40px;
+    opacity: 1;
+    z-index: 3;
+    animation-name: jump;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+.pink {
+    color: #ff0000;
+    font-size: 200px;
+    z-index:2 ;
+    animation: jump 3s linear 0.5s infinite;
+}
+.purple {
+    color: #0004ff;
+    font-size: 200px;
+    bottom: 200px;
+    right: 40px;
+    animation: jump 3s linear 1s infinite ;
+}
+.buttons {
+     font-size: 30px;
+    border-radius: 0px;
+    text-decoration: none;
+    height: 50px;
+     width: 300px;
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     opacity: 0.5;
+     padding: 10px;
+}
+.blacker {
+    color: white;
+    background-color: black;
+    display: block;
+    text-align: center;
+    z-index: 3;
+    opacity: 1;
+    transition: 1s;
+    transform: translate(-50%, -50%)
+    
+}
+.pinker {
+
+    background-color: #ff0000;
+    z-index: 2;
+    
+ transform: translate(-60%, -60%);
+}
+.purpler {
+    background-color: #1100ff;
+    transform: translate(-40%, -40%);
+}
+body{
+    text-align: center;
+    
+}
+.blacker:hover{
+    background-color: white;
+    color: black;
+}
+.up{
+    width: 10%;
+    height: 5vh;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    text-decoration: none;
+    background-color: black;
+    border-radius: 20% ;
+    font-size: 16px;
+    color: aliceblue;
+    
+}
+@keyframes jump {
+    0%{
+    transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-90px);
+    }
+    100%{
+transform: translateY(0);
+    }
+}
+.mar{
+    
+    border: 2px black;
+    border-radius: 30px;
+    margin-right: 25%;
+    height: 45%;
+    display: inline-block;
+    width: 30%;
+}
+
+.cam{
+    
+    border: 2px black;
+    border-radius: 30px;
+
+    height: 45%;
+    display: inline-block;
+    width: 30%;
+}
+
+
+ h3 {
+    display: inline-block;
+    width: 30%;
+    
+}
+
